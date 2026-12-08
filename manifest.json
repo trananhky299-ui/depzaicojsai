@@ -1,0 +1,19 @@
+{
+  "name": "Đỉnh Cao Olympia — Tổng Ôn THPT & Việt Nam Xưa - Nay",
+  "short_name": "Olympia THPT",
+  "description": "Web trắc nghiệm 4 đáp án phong cách Đường lên đỉnh Olympia gồm 220 câu hỏi tổng ôn lớp 10, 11, 12 (GDPT 2018) & Lịch sử - Triều đại - Trạng nguyên - Xã hội Việt Nam 2026.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf7f2",
+  "theme_color": "#1b2e4b",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%231b2e4b'/%3E%3Cpath d='M64 102c-22-8-34-28-34-52 0-14 7-26 17-31M64 102c22-8 34-28 34-52 0-14-7-26-17-31' stroke='%23d49415' stroke-width='9' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='64' cy='50' r='13' stroke='%23d49415' stroke-width='8' fill='none'/%3E%3Cpath d='M48 108h32' stroke='%23d49415' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

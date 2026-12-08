@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b2e4b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Olympia THPT" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>Đỉnh Cao Olympia — Tổng Ôn Kiến Thức THPT (10, 11, 12) &amp; Việt Nam Xưa - Nay</title>
+  <meta name="description" content="Hệ thống trắc nghiệm 4 đáp án phong cách Đường lên đỉnh Olympia gồm 220 câu hỏi tổng ôn Triều đại Việt Nam, Trạng nguyên, Nhà nước - Xã hội hiện tại (2025-2026) và toàn bộ các môn THPT lớp 10, 11, 12 chương trình GDPT 2018." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-lockup">
+        <div class="laurel-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20c-4.5-1.5-7-5.5-7-10.5C5 6.5 6.5 4 8.5 3" />
+            <path d="M12 20c4.5-1.5 7-5.5 7-10.5 0-3-1.5-5.5-3.5-6.5" />
+            <circle cx="12" cy="9" r="2.5" />
+            <path d="M9 21h6" />
+          </svg>
+        </div>
+        <div>
+          <p class="brand-title">Đỉnh Cao Olympia Việt Nam</p>
+          <p class="brand-subtitle">Tổng Ôn THPT 10 · 11 · 12 &amp; Lịch Sử - Xã Hội Xưa &amp; Nay</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Điều hướng chế độ thi">
+        <button type="button" class="nav-tab is-active" id="nav-tab-home" data-tab="home">Tổng Quan</button>
+        <button type="button" class="nav-tab" id="nav-tab-olympia" data-tab="olympia">Thi Olympia 4 Phần</button>
+        <button type="button" class="nav-tab" id="nav-tab-practice" data-tab="practice">Tổng Ôn Theo Môn</button>
+        <button type="button" class="nav-tab" id="nav-tab-bank" data-tab="bank">Kho 220 Câu Hỏi</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-toggle-sound" aria-label="Bật tắt âm thanh">🔊 Âm thanh</button>
+        <button type="button" class="icon-btn" id="btn-toggle-theme" aria-label="Đổi giao diện sáng tối">☾ Trường quay S14</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- VIEW 1: TỔNG QUAN -->
+    <section id="view-home" class="view-section is-visible" aria-labelledby="main-heading">
+      <div class="intro-panel">
+        <div class="intro-top">
+          <div>
+            <h1 id="main-heading" class="intro-heading">Đấu Trường Tri Thức Olympia &amp; Tổng Ôn THPT Việt Nam</h1>
+            <p class="intro-desc">
+              Hệ thống trắc nghiệm 4 đáp án chuẩn kiến thức Chương trình GDPT 2018 (Lớp 10, 11, 12 đủ 9 môn Toán, Lí, Hóa IUPAC, Sinh, Tin, Văn, Sử, Địa, Anh) kết hợp chuyên sâu các Triều đại, Khoa bảng - Trạng nguyên và Tình hình Nhà nước - Xã hội Việt Nam cập nhật 2025–2026.
+            </p>
+          </div>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-item">
+            <div class="stat-value" id="stat-total-q">220 câu</div>
+            <div class="stat-label">Ngân hàng câu hỏi đã kiểm chứng</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-best-oly">0 điểm</div>
+            <div class="stat-label">Kỷ lục Vòng Nguyệt Quế</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-accuracy">0 lượt</div>
+            <div class="stat-label">Lượt trả lời &amp; Tỷ lệ đúng</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-wrong-starred">0 sai · 0 dấu sao</div>
+            <div class="stat-label">Bộ câu hỏi cần ôn lại</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mode-grid">
+        <article class="surface-card">
+          <div>
+            <span class="card-tag">Chế độ truyền hình</span>
+            <h2 class="card-title">Đường Lên Đỉnh Olympia (4 Phần Thi)</h2>
+            <p class="card-text">
+              Trải nghiệm trọn vẹn 4 vòng thi gay cấn: Khởi Động (12 câu/12 môn), Vượt Chướng Ngại Vật (mở hàng ngang &amp; bấm chuông từ khóa), Tăng Tốc (40-30-20-10đ theo giây) và Về Đích cùng Ngôi Sao Hy Vọng.
+            </p>
+          </div>
+          <button type="button" class="btn-primary" id="cta-go-olympia">Vào Đấu Trường Olympia</button>
+        </article>
+
+        <article class="surface-card">
+          <div>
+            <span class="card-tag">Cày đề linh hoạt</span>
+            <h2 class="card-title">Tổng Ôn Theo Môn &amp; Khối 10 · 11 · 12</h2>
+            <p class="card-text">
+              Tự tạo đề từ 10 đến 200 câu theo từng môn học, khối lớp hoặc chuyên đề Triều đại, Trạng nguyên, Thời sự 2026. Hỗ trợ xem giải thích ngay hoặc thi thử bấm giờ và làm lại các câu sai.
+            </p>
+          </div>
+          <button type="button" class="btn-secondary" id="cta-go-practice">Luyện Đề Tổng Ôn</button>
+        </article>
+
+        <article class="surface-card">
+          <div>
+            <span class="card-tag">Ôn tập &amp; Tra cứu</span>
+            <h2 class="card-title">Kho Tri Thức 220 Câu &amp; Flashcard</h2>
+            <p class="card-text">
+              Tra cứu nhanh toàn bộ ngân hàng câu hỏi kèm lời giải chi tiết theo từng từ khóa (ví dụ: Trạng nguyên, 34 đơn vị hành chính, Nghị quyết 57, IUPAC, Bayes, Operon Lac...).
+            </p>
+          </div>
+          <button type="button" class="btn-secondary" id="cta-go-bank">Mở Kho Câu Hỏi</button>
+        </article>
+      </div>
+
+      <section class="surface-card" aria-labelledby="matrix-heading">
+        <div>
+          <h2 id="matrix-heading" class="card-title">12 Lĩnh Vực Kiến Thức Trong Bộ Đề (Nhấn vào môn để luyện ngay)</h2>
+          <p class="card-text">Bao phủ toàn diện Lịch sử Nhà nước - Khoa bảng - Đời sống xã hội Việt Nam xưa &amp; nay cùng 9 môn văn hóa THPT.</p>
+        </div>
+        <div id="home-subject-matrix" class="subject-matrix"></div>
+      </section>
+    </section>
+
+    <!-- VIEW 2: ĐẤU TRƯỜNG OLYMPIA -->
+    <section id="view-olympia" class="view-section" aria-label="Thi đấu Đường lên đỉnh Olympia">
+      <div id="olympia-root"></div>
+    </section>
+
+    <!-- VIEW 3: TỔNG ÔN LUYỆN ĐỀ -->
+    <section id="view-practice" class="view-section" aria-label="Tổng ôn luyện đề theo môn">
+      <div id="practice-root"></div>
+    </section>
+
+    <!-- VIEW 4: KHO 220 CÂU HỎI -->
+    <section id="view-bank" class="view-section" aria-label="Kho câu hỏi và tra cứu">
+      <div class="filter-bar is-collapsed" id="bank-filter-bar">
+        <div class="field-group" style="grid-column: span 2;">
+          <label for="bank-search">Tìm kiếm từ khóa (câu hỏi, đáp án, giải thích)</label>
+          <input type="search" id="bank-search" class="field-control" placeholder="VD: Trạng nguyên, 34 đơn vị, Nghị quyết 57, IUPAC..." />
+        </div>
+        <div class="field-group mobile-collapsible">
+          <label for="bank-cat">Chuyên đề / Môn học</label>
+          <select id="bank-cat" class="field-control">
+            <option value="all">Tất cả 12 chuyên đề</option>
+          </select>
+        </div>
+        <div class="field-group mobile-collapsible">
+          <label for="bank-grade">Khối lớp</label>
+          <select id="bank-grade" class="field-control">
+            <option value="all">Tất cả khối lớp</option>
+            <option value="Lớp 10">Lớp 10</option>
+            <option value="Lớp 11">Lớp 11</option>
+            <option value="Lớp 12">Lớp 12</option>
+            <option value="Tổng hợp">Tổng hợp (Triều đại · Trạng nguyên · XH)</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.65rem;margin-bottom:0.95rem;">
+        <span id="bank-count-label" style="font-size:0.86rem;color:var(--text-secondary);font-weight:600;"></span>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <button type="button" class="icon-btn mobile-filter-toggle" id="btn-toggle-bank-filters">Bộ lọc môn &amp; lớp ▾</button>
+          <button type="button" class="btn-secondary" id="btn-toggle-flashcard">Ẩn đáp án (Tự dò)</button>
+        </div>
+      </div>
+
+      <div id="bank-results" class="bank-list"></div>
+      <div id="bank-load-more" style="margin-top:1rem;text-align:center;"></div>
+    </section>
+  </main>
+
+  <!-- Fixed Bottom Navigation for Mobile Thumbs -->
+  <nav class="mobile-bottom-nav" aria-label="Thanh điều hướng di động">
+    <button type="button" class="mobile-nav-item is-active" data-tab="home">
+      <span class="m-ico" aria-hidden="true">🏛️</span>
+      <span>Tổng Quan</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-tab="olympia">
+      <span class="m-ico" aria-hidden="true">🏆</span>
+      <span>Olympia</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-tab="practice">
+      <span class="m-ico" aria-hidden="true">📚</span>
+      <span>Tổng Ôn</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-tab="bank">
+      <span class="m-ico" aria-hidden="true">🔎</span>
+      <span>Kho 220</span>
+    </button>
+  </nav>
+
+  <script src="./app.js"></script>
+</body>
+</html>
